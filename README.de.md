@@ -1,10 +1,10 @@
 <div align="center">
 
-# Gazetify – Zeitung online erstellen mit KI
+# Gazetify – Zeitung online erstellen mit KI, druckfertiges PDF, MCP-Server für Claude
 
 Layoutprogramm für Zeitungen im Browser, auch am Handy: PDF einer alten Ausgabe hochladen, sagen, was in die neue soll, druckfertiges PDF herunterladen.
 
-[**Gazetify öffnen**](https://gazetify.nsju.org.ua/de/) · [Kostenlose Vorlagen](https://github.com/DanikVR/newspaper-templates/blob/main/README.de.md) · [Kreuzworträtsel-Generator](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.de.md) · [Kommerzielle Nutzung](COMMERCIAL.md)
+[**Gazetify öffnen**](https://gazetify.nsju.org.ua/de/) · [Kostenlose Vorlagen](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.de.md) · [Kreuzworträtsel-Generator](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.de.md) · [Kommerzielle Nutzung](COMMERCIAL.md)
 
 [English](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **Deutsch** · [Français](README.fr.md)
 
@@ -77,8 +77,8 @@ Möchten Sie Gazetify zuerst ausprobieren? [Öffnen Sie unsere Website](https://
 
 ## Offener Code und kostenlose Dateien
 
-- [**Rätselgenerator**](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.de.md) — JavaScript: Kreuzworträtsel aus eigenen Wörtern, Sudoku, Nonogramme
-- [**Zeitungsvorlagen**](https://github.com/DanikVR/newspaper-templates/blob/main/README.de.md) — PDF und HTML: Zeitung, Schülerzeitung, Gemeindebrief, Newsletter, Preisliste, Flyer
+- [**Rätselgenerator**](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.de.md) — JavaScript: Kreuzworträtsel aus eigenen Wörtern, Sudoku, Nonogramme
+- [**Zeitungsvorlagen**](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.de.md) — PDF und HTML: Zeitung, Schülerzeitung, Gemeindebrief, Newsletter, Preisliste, Flyer
 - [**Chrome-Erweiterung**](chrome-extension) — Claude neben dem Editor in einem Fenster
 - [**Prompts für Redaktionen**](docs/prompts.md) — Fertige Aufträge an die KI
 - [**Checkliste vor dem Druck**](docs/print-checklist.md) — Was vor der Abgabe zu prüfen ist
@@ -98,7 +98,7 @@ Editor und Druckserver laufen auf unserer Website und liegen nicht in diesem Rep
 ## Fragen
 
 **Wie erstelle ich eine Zeitung online?**
-Gazetify öffnen, ein PDF oder eine der [kostenlosen Vorlagen](https://github.com/DanikVR/newspaper-templates/blob/main/README.de.md) hochladen, Texte und Fotos einsetzen, auf PDF klicken.
+Gazetify öffnen, ein PDF oder eine der [kostenlosen Vorlagen](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.de.md) hochladen, Texte und Fotos einsetzen, auf PDF klicken.
 
 **Ersetzt es InDesign oder Publisher?**
 Für Zeitungen, Gemeindebriefe und Broschüren ja. Es liest PDF und IDML. Dateien in .indd und .pub bitte vorher als PDF speichern.

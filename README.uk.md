@@ -1,10 +1,10 @@
 <div align="center">
 
-# Gazetify — верстка газети онлайн зі ШІ
+# Gazetify — верстка газети онлайн зі ШІ, PDF для друкарні, MCP-сервер для Claude
 
 Програма для верстки газети в браузері, працює і на телефоні: завантажте PDF минулого номера, скажіть, що потрібно в новому, і заберіть готовий PDF для друкарні.
 
-[**Відкрити Gazetify**](https://gazetify.nsju.org.ua/) · [Безкоштовні шаблони](https://github.com/DanikVR/newspaper-templates/blob/main/README.uk.md) · [Генератор кросвордів](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.uk.md) · [Комерційне використання](COMMERCIAL.md)
+[**Відкрити Gazetify**](https://gazetify.nsju.org.ua/) · [Безкоштовні шаблони](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.uk.md) · [Генератор кросвордів](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.uk.md) · [Комерційне використання](COMMERCIAL.md)
 
 [English](README.md) · **Українська** · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 
@@ -77,8 +77,8 @@
 
 ## Відкритий код і безкоштовні файли
 
-- [**Генератор головоломок**](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.uk.md) — JavaScript: кросворди з ваших слів, судоку, японські кросворди, переноси для української та російської
-- [**Шаблони газет**](https://github.com/DanikVR/newspaper-templates/blob/main/README.uk.md) — PDF і HTML: газета, шкільна газета, парафіяльний листок, розсилка, прайс, буклет
+- [**Генератор головоломок**](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.uk.md) — JavaScript: кросворди з ваших слів, судоку, японські кросворди, переноси для української та російської
+- [**Шаблони газет**](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.uk.md) — PDF і HTML: газета, шкільна газета, парафіяльний листок, розсилка, прайс, буклет
 - [**Розширення Chrome**](chrome-extension) — Claude поруч із редактором в одному вікні
 - [**Запити для редактора**](docs/prompts.md) — Готові прохання до ШІ: верстка, заголовки, коректура, переклад
 - [**Перевірка перед друком**](docs/print-checklist.md) — Що перевірити, перш ніж віддати PDF у друкарню
@@ -98,7 +98,7 @@
 ## Запитання
 
 **Як створити газету онлайн?**
-Відкрийте Gazetify, завантажте PDF минулого номера або один із [безкоштовних шаблонів](https://github.com/DanikVR/newspaper-templates/blob/main/README.uk.md), поставте свої статті й фото, натисніть PDF.
+Відкрийте Gazetify, завантажте PDF минулого номера або один із [безкоштовних шаблонів](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.uk.md), поставте свої статті й фото, натисніть PDF.
 
 **Чи замінить вона InDesign або Publisher?**
 Для газет, листків і брошур — так. Вона читає PDF та IDML. Файли .indd і .pub спершу збережіть як PDF.
@@ -107,7 +107,7 @@
 Файл робиться у форматі PDF/X-4 з потрібними фарбами й перевіряється після створення. Справжні номери газет — на сайті.
 
 **Як створити сканворд зі своїх слів?**
-У Gazetify: «Додати» → «Сканворд», впишіть слова або тему. Простий кросворд можна зробити [відкритим генератором](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.uk.md).
+У Gazetify: «Додати» → «Сканворд», впишіть слова або тему. Простий кросворд можна зробити [відкритим генератором](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.uk.md).
 
 ---
 

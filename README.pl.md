@@ -1,10 +1,10 @@
 <div align="center">
 
-# Gazetify – skład gazety online z AI
+# Gazetify – skład gazety online z AI, PDF do druku, serwer MCP dla Claude
 
 Program do składu gazety w przeglądarce, działa też w telefonie: wgraj PDF poprzedniego numeru, powiedz, co ma być w nowym, i pobierz PDF gotowy do druku.
 
-[**Otwórz Gazetify**](https://gazetify.nsju.org.ua/pl/) · [Darmowe szablony](https://github.com/DanikVR/newspaper-templates/blob/main/README.pl.md) · [Generator krzyżówek](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.pl.md) · [Użycie komercyjne](COMMERCIAL.md)
+[**Otwórz Gazetify**](https://gazetify.nsju.org.ua/pl/) · [Darmowe szablony](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.pl.md) · [Generator krzyżówek](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.pl.md) · [Użycie komercyjne](COMMERCIAL.md)
 
 [English](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · **Polski** · [Deutsch](README.de.md) · [Français](README.fr.md)
 
@@ -77,8 +77,8 @@ Chcesz najpierw wypróbować Gazetify? [Otwórz naszą stronę](https://gazetify
 
 ## Otwarty kod i darmowe pliki
 
-- [**Generator łamigłówek**](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.pl.md) — JavaScript: krzyżówki z Twoich słów, sudoku, obrazki logiczne
-- [**Szablony gazet**](https://github.com/DanikVR/newspaper-templates/blob/main/README.pl.md) — PDF i HTML: gazeta, gazetka szkolna, gazetka parafialna, biuletyn, cennik, broszura
+- [**Generator łamigłówek**](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.pl.md) — JavaScript: krzyżówki z Twoich słów, sudoku, obrazki logiczne
+- [**Szablony gazet**](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.pl.md) — PDF i HTML: gazeta, gazetka szkolna, gazetka parafialna, biuletyn, cennik, broszura
 - [**Rozszerzenie Chrome**](chrome-extension) — Claude obok edytora w jednym oknie
 - [**Prompty dla redaktora**](docs/prompts.md) — Gotowe polecenia dla AI
 - [**Lista kontrolna przed drukiem**](docs/print-checklist.md) — Co sprawdzić przed wysłaniem PDF
@@ -98,7 +98,7 @@ Edytor i serwer druku działają na naszej stronie i nie ma ich w tym repozytori
 ## Pytania
 
 **Jak zrobić gazetę online?**
-Otwórz Gazetify, wgraj PDF lub jeden z [darmowych szablonów](https://github.com/DanikVR/newspaper-templates/blob/main/README.pl.md), wstaw teksty i zdjęcia, kliknij PDF.
+Otwórz Gazetify, wgraj PDF lub jeden z [darmowych szablonów](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.pl.md), wstaw teksty i zdjęcia, kliknij PDF.
 
 **Czy zastąpi InDesign lub Publisher?**
 Do gazet, biuletynów i broszur – tak. Czyta PDF i IDML. Pliki .indd i .pub zapisz najpierw jako PDF.

@@ -1,11 +1,11 @@
-# Gazetify
+# Gazetify: online newspaper layout, print-ready PDF and a hosted MCP server for Claude
 
 > Online newspaper layout software with AI: upload a PDF of a past issue, tell the assistant what the next issue needs, download a print-ready PDF (PDF/X-4, CMYK or black plus a spot colour). Works in the browser and on a phone. Interface: Ukrainian, Russian, English, Polish, German, French. Made by journalists for journalists.
 
 - Site: https://gazetify.nsju.org.ua/en/
 - Real issues made in it (PDF): https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf, https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf, https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf
-- Puzzle generator, source code: https://github.com/DanikVR/crossword-sudoku-nonogram
-- Newspaper templates: https://github.com/DanikVR/newspaper-templates
+- Puzzle generator, source code: https://github.com/DanikVR/crossword-sudoku-nonogram-generator
+- Newspaper templates: https://github.com/DanikVR/newspaper-templates-pdf-html
 - Claude connector (MCP): docs/connect-claude.md
 - Free for members of NUJU, the Independent Media Trade Union of Ukraine, IFJ, EFJ, IPI, and charities that help Ukrainian journalists. Code: PolyForm Noncommercial 1.0.0. Commercial use: https://t.me/GuruAppSheet
 - The editor and the print server run on the site; their source is not in this repository.

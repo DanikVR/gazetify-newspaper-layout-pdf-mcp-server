@@ -1,10 +1,10 @@
 <div align="center">
 
-# Gazetify — créer un journal en ligne avec l’IA
+# Gazetify — créer un journal en ligne avec l’IA, PDF prêt à imprimer, serveur MCP pour Claude
 
 Logiciel de mise en page de journal dans le navigateur, même sur téléphone : importez le PDF d’un ancien numéro, dites ce qu’il faut dans le nouveau, téléchargez un PDF prêt à imprimer.
 
-[**Ouvrir Gazetify**](https://gazetify.nsju.org.ua/fr/) · [Modèles gratuits](https://github.com/DanikVR/newspaper-templates/blob/main/README.fr.md) · [Générateur de mots croisés](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.fr.md) · [Usage commercial](COMMERCIAL.md)
+[**Ouvrir Gazetify**](https://gazetify.nsju.org.ua/fr/) · [Modèles gratuits](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.fr.md) · [Générateur de mots croisés](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.fr.md) · [Usage commercial](COMMERCIAL.md)
 
 [English](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · **Français**
 
@@ -77,8 +77,8 @@ Envie d’essayer Gazetify d’abord ? [Ouvrez notre site](https://gazetify.nsju
 
 ## Code ouvert et fichiers gratuits
 
-- [**Générateur de jeux**](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.fr.md) — JavaScript : mots croisés avec vos mots, sudoku, picross
-- [**Modèles de journaux**](https://github.com/DanikVR/newspaper-templates/blob/main/README.fr.md) — PDF et HTML : journal, journal scolaire, bulletin paroissial, lettre, tarif, dépliant
+- [**Générateur de jeux**](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.fr.md) — JavaScript : mots croisés avec vos mots, sudoku, picross
+- [**Modèles de journaux**](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.fr.md) — PDF et HTML : journal, journal scolaire, bulletin paroissial, lettre, tarif, dépliant
 - [**Extension Chrome**](chrome-extension) — Claude à côté de l’éditeur, dans une fenêtre
 - [**Prompts pour la rédaction**](docs/prompts.md) — Demandes prêtes pour l’IA
 - [**Liste de contrôle avant impression**](docs/print-checklist.md) — À vérifier avant l’envoi à l’imprimerie
@@ -98,7 +98,7 @@ L’éditeur et le serveur d’impression fonctionnent sur notre site et ne sont
 ## Questions
 
 **Comment créer un journal en ligne ?**
-Ouvrez Gazetify, importez un PDF ou l’un des [modèles gratuits](https://github.com/DanikVR/newspaper-templates/blob/main/README.fr.md), placez vos textes et photos, cliquez sur PDF.
+Ouvrez Gazetify, importez un PDF ou l’un des [modèles gratuits](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.fr.md), placez vos textes et photos, cliquez sur PDF.
 
 **Peut-il remplacer InDesign ou Publisher ?**
 Pour les journaux, bulletins et brochures, oui. Il lit les PDF et les IDML. Enregistrez d’abord les fichiers .indd et .pub en PDF.

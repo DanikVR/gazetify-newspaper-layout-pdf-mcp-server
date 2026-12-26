@@ -1,6 +1,6 @@
-# Connecting Claude to Gazetify (MCP)
+# MCP server for newspaper layout and PDF: connect Claude to Gazetify
 
-[Gazetify](https://gazetify.nsju.org.ua/en/) has a connector for Claude: Claude sees your issues and templates and edits them, using your own Claude subscription. No API key is needed.
+[Gazetify](https://gazetify.nsju.org.ua/en/) has a hosted MCP server (connector) for Claude: Claude sees your issues and templates and edits them, using your own Claude subscription. No API key is needed.
 
 1. Sign in to Gazetify and open **AI settings → Connecting Claude**.
 2. Press **Connect to Claude**. In Claude click **Continue**, then **Connect**. The Gazetify page opens: click **Allow**.

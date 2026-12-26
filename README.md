@@ -1,10 +1,10 @@
 <div align="center">
 
-# Gazetify — online newspaper maker with AI
+# Gazetify — AI newspaper maker and layout, print-ready PDF, MCP server for Claude
 
 Newspaper layout software in the browser, even on a phone: upload a PDF of a past issue, say what the next one needs, download a print-ready PDF.
 
-[**Open Gazetify**](https://gazetify.nsju.org.ua/en/) · [Free templates](https://github.com/DanikVR/newspaper-templates) · [Puzzle generator](https://github.com/DanikVR/crossword-sudoku-nonogram) · [Commercial use](COMMERCIAL.md)
+[**Open Gazetify**](https://gazetify.nsju.org.ua/en/) · [Free templates](https://github.com/DanikVR/newspaper-templates-pdf-html) · [Puzzle generator](https://github.com/DanikVR/crossword-sudoku-nonogram-generator) · [Commercial use](COMMERCIAL.md)
 
 **English** · [Українська](README.uk.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 
@@ -77,8 +77,8 @@ Want to try Gazetify first? [Open the site](https://gazetify.nsju.org.ua/en/) an
 
 ## Open code and free files
 
-- [**Puzzle generator**](https://github.com/DanikVR/crossword-sudoku-nonogram) — JavaScript: crosswords from your words, sudoku, nonograms, hyphenation for Russian and Ukrainian
-- [**Newspaper templates**](https://github.com/DanikVR/newspaper-templates) — PDF and HTML: newspaper, school newspaper, church bulletin, newsletter, price list, brochure
+- [**Puzzle generator**](https://github.com/DanikVR/crossword-sudoku-nonogram-generator) — JavaScript: crosswords from your words, sudoku, nonograms, hyphenation for Russian and Ukrainian
+- [**Newspaper templates**](https://github.com/DanikVR/newspaper-templates-pdf-html) — PDF and HTML: newspaper, school newspaper, church bulletin, newsletter, price list, brochure
 - [**Chrome extension**](chrome-extension) — Claude beside the editor in one window
 - [**Prompts for editors**](docs/prompts.md) — Ready requests: layout, headlines, proofreading, translation
 - [**Print checklist**](docs/print-checklist.md) — What to check before a PDF goes to the printing house
@@ -98,7 +98,7 @@ The editor and the print server run on our site and are not in this repository. 
 ## Questions
 
 **How do I make a newspaper online?**
-Open Gazetify, upload a PDF of a past issue or one of the [free templates](https://github.com/DanikVR/newspaper-templates), put in your stories and photos, press PDF.
+Open Gazetify, upload a PDF of a past issue or one of the [free templates](https://github.com/DanikVR/newspaper-templates-pdf-html), put in your stories and photos, press PDF.
 
 **Can I use it instead of InDesign or Publisher?**
 For newspapers, bulletins and brochures — yes. It reads PDF and IDML. Files in .indd and .pub have to be saved as PDF first.

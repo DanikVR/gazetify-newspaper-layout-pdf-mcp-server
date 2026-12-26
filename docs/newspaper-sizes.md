@@ -21,4 +21,4 @@ An odd page has the fold on its left, an even page on its right.
 
 A column of 42–85 mm reads well. Two stories side by side should not have headlines of the same size.
 
-Free pages in these sizes: [newspaper-templates](https://github.com/DanikVR/newspaper-templates). Make yours online: [Gazetify](https://gazetify.nsju.org.ua/en/).
+Free pages in these sizes: [newspaper-templates](https://github.com/DanikVR/newspaper-templates-pdf-html). Make yours online: [Gazetify](https://gazetify.nsju.org.ua/en/).
