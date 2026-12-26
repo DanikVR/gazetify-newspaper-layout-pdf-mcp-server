@@ -1,8 +1,8 @@
 <div align="center">
 
-# Gazetify — créer un journal en ligne avec l’IA, PDF prêt à imprimer, serveur MCP pour Claude
+# Gazetify — mise en page de journal et magazine avec l’IA : PDF prêt à imprimer, serveur MCP pour Claude
 
-Logiciel de mise en page de journal dans le navigateur, même sur téléphone : importez le PDF d’un ancien numéro, dites ce qu’il faut dans le nouveau, téléchargez un PDF prêt à imprimer.
+Créer un journal, un magazine, un livre ou une brochure avec l’IA et automatiser la mise en page, dans le navigateur et sur téléphone : importez le PDF d’un ancien numéro, dites ce qu’il faut dans le nouveau, téléchargez un PDF prêt à imprimer. Une alternative à InDesign pour les rédactions.
 
 [**Ouvrir Gazetify**](https://gazetify.nsju.org.ua/fr/) · [Modèles gratuits](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.fr.md) · [Générateur de mots croisés](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.fr.md) · [Usage commercial](COMMERCIAL.md)
 
@@ -52,13 +52,13 @@ Journaux locaux, magazines, journal scolaire, bulletin paroissial, lettre d’in
 
 ## Pour qui c’est gratuit
 
-<img src="media/logos/logo-nsju.svg" alt="NUJU" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ifj.png" alt="IFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-efj.webp" alt="EFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ipi.svg" alt="IPI" height="52">
+<a href="https://nsju.org/"><img src="media/logos/logo-nsju.svg" alt="NUJU" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine"><img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.ifj.org/"><img src="media/logos/logo-ifj.png" alt="IFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://europeanjournalists.org/"><img src="media/logos/logo-efj.webp" alt="EFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://ipi.media/"><img src="media/logos/logo-ipi.svg" alt="IPI" height="52"></a>
 
-- Les membres de l’Union nationale des journalistes d’Ukraine
-- Les membres du Syndicat indépendant des médias d’Ukraine
-- Les membres de la Fédération internationale des journalistes
-- Les membres de la Fédération européenne des journalistes
-- Les membres de l’Institut international de la presse
+- [Les membres de l’Union nationale des journalistes d’Ukraine](https://nsju.org/)
+- [Les membres du Syndicat indépendant des médias d’Ukraine](https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine)
+- [Les membres de la Fédération internationale des journalistes](https://www.ifj.org/)
+- [Les membres de la Fédération européenne des journalistes](https://europeanjournalists.org/)
+- [Les membres de l’Institut international de la presse](https://ipi.media/)
 - Les fondations caritatives qui aident les journalistes ukrainiens
 - Les entreprises et les particuliers qui ont aidé les journalistes pendant la guerre
 - Les développeurs : le code ouvert, pour des projets non commerciaux

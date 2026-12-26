@@ -1,8 +1,8 @@
 <div align="center">
 
-# Gazetify – skład gazety online z AI, PDF do druku, serwer MCP dla Claude
+# Gazetify – AI do składu gazety i magazynu online: PDF do druku, serwer MCP dla Claude
 
-Program do składu gazety w przeglądarce, działa też w telefonie: wgraj PDF poprzedniego numeru, powiedz, co ma być w nowym, i pobierz PDF gotowy do druku.
+Sztuczna inteligencja do składu gazet, magazynów, książek i broszur, automatyzacja pracy w przeglądarce i w telefonie: wgraj PDF poprzedniego numeru, powiedz, co ma być w nowym, i pobierz PDF gotowy do druku. Skład bez InDesigna.
 
 [**Otwórz Gazetify**](https://gazetify.nsju.org.ua/pl/) · [Darmowe szablony](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.pl.md) · [Generator krzyżówek](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.pl.md) · [Użycie komercyjne](COMMERCIAL.md)
 
@@ -52,13 +52,13 @@ Gazety lokalne, czasopisma, gazetka szkolna, gazetka parafialna, biuletyny, gaze
 
 ## Kto korzysta za darmo
 
-<img src="media/logos/logo-nsju.svg" alt="NUJU" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ifj.png" alt="IFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-efj.webp" alt="EFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ipi.svg" alt="IPI" height="52">
+<a href="https://nsju.org/"><img src="media/logos/logo-nsju.svg" alt="NUJU" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine"><img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.ifj.org/"><img src="media/logos/logo-ifj.png" alt="IFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://europeanjournalists.org/"><img src="media/logos/logo-efj.webp" alt="EFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://ipi.media/"><img src="media/logos/logo-ipi.svg" alt="IPI" height="52"></a>
 
-- Członkowie Narodowego Związku Dziennikarzy Ukrainy
-- Członkowie Niezależnego Związku Zawodowego Mediów Ukrainy
-- Członkowie Międzynarodowej Federacji Dziennikarzy
-- Członkowie Europejskiej Federacji Dziennikarzy
-- Członkowie Międzynarodowego Instytutu Prasy
+- [Członkowie Narodowego Związku Dziennikarzy Ukrainy](https://nsju.org/)
+- [Członkowie Niezależnego Związku Zawodowego Mediów Ukrainy](https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine)
+- [Członkowie Międzynarodowej Federacji Dziennikarzy](https://www.ifj.org/)
+- [Członkowie Europejskiej Federacji Dziennikarzy](https://europeanjournalists.org/)
+- [Członkowie Międzynarodowego Instytutu Prasy](https://ipi.media/)
 - Fundacje charytatywne, które pomagają ukraińskim dziennikarzom
 - Przedsiębiorstwa, firmy i osoby prywatne, które pomagały dziennikarzom w czasie wojny
 - Programiści: otwarty kod do projektów niekomercyjnych

@@ -1,8 +1,8 @@
 <div align="center">
 
-# Gazetify — верстка газети онлайн зі ШІ, PDF для друкарні, MCP-сервер для Claude
+# Gazetify — ШІ для верстки газети й журналу онлайн: PDF для друкарні, MCP-сервер для Claude
 
-Програма для верстки газети в браузері, працює і на телефоні: завантажте PDF минулого номера, скажіть, що потрібно в новому, і заберіть готовий PDF для друкарні.
+Нейромережа для верстки газет, журналів, книжок і брошур, автоматизація рутини в браузері й на телефоні: завантажте PDF минулого номера, скажіть, що потрібно в новому, і заберіть готовий PDF для друкарні. Верстка без InDesign.
 
 [**Відкрити Gazetify**](https://gazetify.nsju.org.ua/) · [Безкоштовні шаблони](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.uk.md) · [Генератор кросвордів](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.uk.md) · [Комерційне використання](COMMERCIAL.md)
 
@@ -52,13 +52,13 @@
 
 ## Хто користується безкоштовно
 
-<img src="media/logos/logo-nsju.svg" alt="NUJU" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ifj.png" alt="IFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-efj.webp" alt="EFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ipi.svg" alt="IPI" height="52">
+<a href="https://nsju.org/"><img src="media/logos/logo-nsju.svg" alt="NUJU" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine"><img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.ifj.org/"><img src="media/logos/logo-ifj.png" alt="IFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://europeanjournalists.org/"><img src="media/logos/logo-efj.webp" alt="EFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://ipi.media/"><img src="media/logos/logo-ipi.svg" alt="IPI" height="52"></a>
 
-- Члени Національної спілки журналістів України
-- Члени Незалежної медіапрофспілки України
-- Члени Міжнародної федерації журналістів
-- Члени Європейської федерації журналістів
-- Члени Міжнародного інституту преси
+- [Члени Національної спілки журналістів України](https://nsju.org/)
+- [Члени Незалежної медіапрофспілки України](https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine)
+- [Члени Міжнародної федерації журналістів](https://www.ifj.org/)
+- [Члени Європейської федерації журналістів](https://europeanjournalists.org/)
+- [Члени Міжнародного інституту преси](https://ipi.media/)
 - Благодійні фонди, які допомагають українським журналістам
 - Підприємства, фірми та приватні особи, які допомагали журналістам під час війни
 - Розробники: відкритий код для некомерційних проєктів

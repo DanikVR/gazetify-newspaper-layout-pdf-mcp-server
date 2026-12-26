@@ -1,8 +1,8 @@
 <div align="center">
 
-# Gazetify – Zeitung online erstellen mit KI, druckfertiges PDF, MCP-Server für Claude
+# Gazetify – KI-Layout für Zeitung und Magazin: druckfertiges PDF, MCP-Server für Claude
 
-Layoutprogramm für Zeitungen im Browser, auch am Handy: PDF einer alten Ausgabe hochladen, sagen, was in die neue soll, druckfertiges PDF herunterladen.
+Zeitung, Magazin, Buch oder Broschüre mit KI erstellen, Layout automatisieren, im Browser und am Handy: PDF einer alten Ausgabe hochladen, sagen, was in die neue soll, druckfertiges PDF herunterladen. Eine InDesign-Alternative für Redaktionen.
 
 [**Gazetify öffnen**](https://gazetify.nsju.org.ua/de/) · [Kostenlose Vorlagen](https://github.com/DanikVR/newspaper-templates-pdf-html/blob/main/README.de.md) · [Kreuzworträtsel-Generator](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.de.md) · [Kommerzielle Nutzung](COMMERCIAL.md)
 
@@ -52,13 +52,13 @@ Lokalzeitungen, Zeitschriften, Schülerzeitung, Gemeindebrief, Vereinszeitung, N
 
 ## Wer es kostenlos nutzt
 
-<img src="media/logos/logo-nsju.svg" alt="NUJU" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ifj.png" alt="IFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-efj.webp" alt="EFJ" height="52">&nbsp;&nbsp;&nbsp;<img src="media/logos/logo-ipi.svg" alt="IPI" height="52">
+<a href="https://nsju.org/"><img src="media/logos/logo-nsju.svg" alt="NUJU" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine"><img src="media/logos/logo-nmpu.webp" alt="Independent Media Trade Union of Ukraine" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.ifj.org/"><img src="media/logos/logo-ifj.png" alt="IFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://europeanjournalists.org/"><img src="media/logos/logo-efj.webp" alt="EFJ" height="52"></a>&nbsp;&nbsp;&nbsp;<a href="https://ipi.media/"><img src="media/logos/logo-ipi.svg" alt="IPI" height="52"></a>
 
-- Mitglieder der Nationalen Journalistenunion der Ukraine (NUJU)
-- Mitglieder der Unabhängigen Mediengewerkschaft der Ukraine
-- Mitglieder der Internationalen Journalisten-Föderation (IFJ)
-- Mitglieder der Europäischen Journalisten-Föderation (EFJ)
-- Mitglieder des International Press Institute (IPI)
+- [Mitglieder der Nationalen Journalistenunion der Ukraine (NUJU)](https://nsju.org/)
+- [Mitglieder der Unabhängigen Mediengewerkschaft der Ukraine](https://www.rcmediafreedom.eu/Tools/Support-centres/Independent-Media-Trade-Union-of-Ukraine)
+- [Mitglieder der Internationalen Journalisten-Föderation (IFJ)](https://www.ifj.org/)
+- [Mitglieder der Europäischen Journalisten-Föderation (EFJ)](https://europeanjournalists.org/)
+- [Mitglieder des International Press Institute (IPI)](https://ipi.media/)
 - Wohltätige Stiftungen, die ukrainischen Journalisten helfen
 - Betriebe, Firmen und Privatpersonen, die Journalisten im Krieg geholfen haben
 - Entwickler: der offene Code für nicht kommerzielle Projekte

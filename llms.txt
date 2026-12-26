@@ -1,6 +1,6 @@
 # Gazetify: online newspaper layout, print-ready PDF and a hosted MCP server for Claude
 
-> Online newspaper layout software with AI: upload a PDF of a past issue, tell the assistant what the next issue needs, download a print-ready PDF (PDF/X-4, CMYK or black plus a spot colour). Works in the browser and on a phone. Interface: Ukrainian, Russian, English, Polish, German, French. Made by journalists for journalists.
+> AI layout generator for newspapers and magazines, an online InDesign alternative for newsrooms: upload a PDF of a past issue, tell the assistant what the next issue needs, download a print-ready PDF (PDF/X-4, CMYK or black plus a spot colour). Works in the browser and on a phone. Interface: Ukrainian, Russian, English, Polish, German, French. Made by journalists for journalists.
 
 - Site: https://gazetify.nsju.org.ua/en/
 - Real issues made in it (PDF): https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf, https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf, https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf
