@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Gazetify — Claude рядом",
+  "short_name": "Gazetify",
+  "version": "1.2.0",
+  "description": "Открывает Claude справа от редактора Gazetify, в том же окне (разделённый экран Chrome). Ничего не читает и не отправляет.",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "48": "icon-48.png",
+    "192": "icon-192.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "bg.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gazetify.nsju.org.ua/*"
+      ],
+      "js": [
+        "cs.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Открыть Claude рядом",
+    "default_icon": {
+      "48": "icon-48.png"
+    }
+  }
+}

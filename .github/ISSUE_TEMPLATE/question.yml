@@ -1,0 +1,9 @@
+name: Question or idea
+description: How to do something in Gazetify, or what is missing
+body:
+  - type: textarea
+    attributes:
+      label: Your question
+      description: Any of the six languages. Please do not attach unpublished pages or personal data.
+    validations:
+      required: true
